@@ -1,0 +1,17 @@
+{
+  "name": "عيادة د/ ابتسام قرني",
+  "short_name": "د/ ابتسام قرني",
+  "description": "نظام إدارة عيادة د/ ابتسام قرني لطب الأسنان",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f4fbfb",
+  "theme_color": "#0e8a8a",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
